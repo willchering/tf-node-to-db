@@ -1,0 +1,27 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+.env
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*.tfvars
+*.tfvars.json
+terraform.tfplan
+terraform.tfplan.json
+terraform.lock.hcl
+
+# Docker
+**/docker-compose.override.yml
+**/Dockerfile.*.swp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
